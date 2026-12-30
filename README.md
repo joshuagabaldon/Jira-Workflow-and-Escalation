@@ -12,6 +12,16 @@ This project builds upon the [Jira Ticket Lifecycle Management](https://github.c
 
 ## Environments and Technologies Used
 
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original-wordmark.svg" width="50" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original-wordmark.svg" width="50" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" width="50" />
+</p>
+          
+
 - Jira Service Management (Cloud)
 - Jira Workflow Editor
 - IT Service Management (ITSM)
